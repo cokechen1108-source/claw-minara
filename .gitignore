@@ -1,0 +1,9 @@
+# 干跑测试临时目录
+.clawminara-dry-run-*
+# 本地测试文件
+_c.json
+_m.json
+# 系统与编辑器
+.DS_Store
+*.swp
+*.swo

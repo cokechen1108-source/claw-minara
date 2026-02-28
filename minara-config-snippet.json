@@ -1,0 +1,38 @@
+{
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "minara": {
+        "baseUrl": "https://api-developer.minara.ai/v1",
+        "apiKey": "${MINARA_API_KEY}",
+        "api": "openai-completions",
+        "models": [
+          { "id": "chat", "name": "Minara Chat" }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "minara/chat"
+      },
+      "models": {
+        "minara/chat": { "alias": "Minara" }
+      }
+    }
+  },
+  "skills": {
+    "entries": {
+      "minara": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "whatsapp": {
+      "enabled": true,
+      "dmPolicy": "pairing"
+    }
+  }
+}
